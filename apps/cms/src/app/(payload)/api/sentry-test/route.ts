@@ -17,6 +17,8 @@ export async function GET(_request: NextRequest) {
 
     return NextResponse.json({ 
       message: "Sentry test API route working",
+      // Lets the Vercel Functions runtime patch version be checked on Preview (route is 404 in production)
+      node: process.version,
       timestamp: new Date().toISOString()
     });
   } catch (error) {
