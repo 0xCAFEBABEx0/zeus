@@ -4,7 +4,7 @@
 # Monorepo: builds the CMS (cms.ausor.ai). The website (apps/web) is an Astro app built for Vercel
 # with @astrojs/vercel and has no standalone server, so it cannot be packaged with this Dockerfile.
 
-FROM node:26.13.0-alpine AS base
+FROM node:26.15.1-alpine AS base
 
 # Install dependencies only when needed
 FROM base AS deps

@@ -93,4 +93,4 @@ Out of scope (not implemented): public user accounts or sign-up, comments, e-com
 | Privacy | Author e-mails are not exposed | Authors are copied into `populatedAuthors` with id and name only |
 | Observability | Errors and performance are tracked per app | Sentry (events tagged `app: cms` / `app: web`), Vercel Analytics and Speed Insights on the website |
 | Maintainability | One source of truth for the content model | The CMS uses the Payload config in `packages/core`; the website uses the types generated from it |
-| Runtime | Supported versions are pinned | Node.js 26.13.0 (`.nvmrc`, `engines`), Bun 1.4.4 |
+| Runtime | Supported versions are pinned | Node.js 26.15.1 (`.nvmrc`, `engines`), Bun 1.4.4 |
