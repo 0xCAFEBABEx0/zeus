@@ -12,7 +12,7 @@ Zeus is a Bun workspace with two apps that are deployed separately: a Payload CM
 
 | Layer | Technology |
 |---|---|
-| Runtime | Node.js 26.13.0, Bun 1.4.4 (package manager and script runner) |
+| Runtime | Node.js 26.15.1, Bun 1.4.4 (package manager and script runner) |
 | CMS framework | Next.js 16 (App Router, Turbopack), React 19 |
 | CMS | Payload 3 (`@payloadcms/next`, Lexical rich text) |
 | Payload plugins | redirects, nested-docs, SEO, form-builder, search, Vercel Blob storage, Payload Cloud |
